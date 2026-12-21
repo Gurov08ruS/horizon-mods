@@ -54,6 +54,14 @@ tags = ["minimap", "map", "world-map", "waypoints", "navigation", "hud", "portal
 
 
 [[versions]]
+version = "0.8.0"
+published = "2026-12-21"
+game = "26.3"
+file = "minimap_worldmap_waypoints_reworked-0.8.0.hmod"
+sha256 = "7cc82431e87b01b4ea92ac9a6a5793672585892b193ae42de42932ebbc8c54ec"
+changelog = "Fast pure-SDK renderer overhaul: direct SDK chunk reads + persistent .mwwr cache (16-32 MiB RAM) + on-demand MC 26.3 local chunk loading, multi-level LOD with instant zoom-out/zoom-in restoration and 0.5x/0.25x detail retention, 85 native 1:1 PNG atlas icons, accurate resource-pack foliage & crisp relief shading, crisp 1:1 minimap, redesigned right-click menu, jitter-free expanding waypoint pills, zoom readout, World-Map-only performance panel, restored chunk/LOD render borders, and portable uses.json verified on Dec 20 Nightly."
+
+[[versions]]
 version = "0.7.19"
 published = "2026-12-19"
 game = "26.3"
