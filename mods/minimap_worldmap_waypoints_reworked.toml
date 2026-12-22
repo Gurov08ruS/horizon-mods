@@ -30,6 +30,8 @@ An adaptive minimap and a full world map for Horizon, with a persistent per-worl
 - Distant terrain uses snow-aware climate/height approximation, fixed world-space biome blending and shared water opacity: snowy taiga and mangrove water retain their expected appearance. Detailed terrain remains authoritative; fresh LOD samples gradually refresh legacy colours.
 - Version 0.7.19 runs 100% on Horizon's official `api = "0.2"` native SDK (zero engine modules, zero mixin injections) and ships `uses.json` so Horizon Launcher can rebuild and carry it forward automatically across Nightly updates without exact-version pinning. Map screens, dialogs and the cache manager use vanilla Minecraft sprites while keeping all colour icons, thumbnails and markers. Built against Nightly 2026-12-13 (7ec3f5b), Minecraft 26.3 and SDK Rust 1.99.1. Existing scoped waypoints, settings and terrain containers remain in use.
 
+**Multiplayer warning:** Some features may be disallowed by servers or trigger anticheat systems. Check the server's rules before using this mod.
+
 Created by daniliammo and continued by Gurov08ruS after the original account was removed from GitHub.
 
 The runtime uses only portable standard-library APIs and is intended for Linux, macOS and Windows. The 0.7.0 SDK port was built and tested in a live Linux game; macOS and Windows runs remain unverified.
