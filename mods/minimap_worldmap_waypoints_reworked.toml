@@ -53,7 +53,6 @@ screenshots = [
 ]
 categories = ["utility", "adventure"]
 tags = ["minimap", "map", "world-map", "waypoints", "navigation", "hud", "portals", "biome"]
-key = "RWQwVo88UXiKlIF0MG0YSn9MFlxcdlzoQUx7yQiXVZEciCpDzgPFW4RJ"
 
 
 [[versions]]
@@ -62,11 +61,6 @@ published = "2026-12-22"
 game = "26.3"
 file = "minimap_worldmap_waypoints_reworked-0.8.2.hmod"
 sha256 = "21afcc12fc89adacc255a37112f54ef293ea9d4fd0d6dcbe06ce0cb87c6b8add"
-signature = """
-untrusted comment: signature from minisign secret key
-RUQwVo88UXiKlPsT59nSaqB2ihUbpHfLNiJqlPGDt145KMWls/aWl1nzyyQEJEblvVetdE1UeYPkzj70FNernuOo33weMAzXJAA=
-trusted comment: minimap_worldmap_waypoints_reworked 0.8.2
-LGtFNBzAjZPUbANvgUVCY8QibwMg+TMGUm6JlFJnowMvIWbpQ7sIJgE3rriIljLWBOm0hgp6bYwlJdS0rFAcBA=="""
 changelog = "Adds entity radar (hostile/neutral/passive diamond markers with ±4-block elevation arrows, optional labels, and per-category colors), refactored 2-column themed Mod Settings UI with visual 8-swatch color picker and interactive Map RAM slider, RAM & performance overhaul (removed 32 MiB cap, O(1) byte tracking, O(log N) LRU, multi-color RAM bar), RAM-only local singleplayer worlds with automatic cleanup of legacy save-*.mwwr caches, offline Saved Maps preview fix, title Mod Options overlay fix, hover Y / LOD / chunk-loading indicators, accurate surface teleport Y, scaled block selection outline, and sharper 0.31x overview zoom."
 
 [[versions]]
